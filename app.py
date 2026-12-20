@@ -15,7 +15,7 @@ from telegram import Update
 from telegram.ext import Application, MessageHandler, filters, ContextTypes
 import imageio_ffmpeg
 
-TELEGRAM_TOKEN = os.environ.get("9096830983:AAGlZdJ7Sq5Cu5H-AsFevHe37_yR9mmIUjA","")
+TELEGRAM_TOKEN = os.environ.get("9096830983:AAEl9h0G5Gej0WiOLyQuRv-VauW5VtgQX8E","")
 ADMIN_ID = int(os.environ.get("ADMIN_ID", "8900016557"))
 
 free_used = {}
