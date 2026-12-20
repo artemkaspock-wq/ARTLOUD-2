@@ -16,7 +16,7 @@ from telegram.ext import Application, MessageHandler, filters, ContextTypes
 import imageio_ffmpeg
 
 TELEGRAM_TOKEN = os.environ.get("9096830983:AAGlZdJ7Sq5Cu5H-AsFevHe37_yR9mmIUjA","")
-ADMIN_ID = int(os.environ.get(8900016557))
+ADMIN_ID = int(os.environ.get("ADMIN_ID" ,"8900016557"))
 
 free_used = {}
 FFMPEG = imageio_ffmpeg.get_ffmpeg_exe()
