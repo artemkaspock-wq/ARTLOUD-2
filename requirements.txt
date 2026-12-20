@@ -1,4 +1,6 @@
 python-telegram-bot
-requests
 flask
 gunicorn
+requests
+pillow
+imageio-ffmpeg
