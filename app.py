@@ -146,8 +146,10 @@ app = Flask(__name__)
 def home():
     return "Bot is running"
 
-t = threading.Thread(target=run_bot, daemon=True)
-t.start()
+def run_flask():
+    app.run(host="0.0.0.0",port=int(os.environ.get("PORT",8080)))
+
+threading.Threard(target=run_flask,daemon=True).start()   
 
 if __name__ == "__main__":
-    app.run(host="0.0.0.0", port=int(os.environ.get("PORT", 8080))) 
+    run_bot()
