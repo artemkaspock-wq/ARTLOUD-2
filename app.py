@@ -149,7 +149,7 @@ def home():
 def run_flask():
     app.run(host="0.0.0.0",port=int(os.environ.get("PORT",8080)))
 
-threading.Threard(target=run_flask,daemon=True).start()   
+threading.Thread(target=run_flask,daemon=True).start()   
 
 if __name__ == "__main__":
     run_bot()
