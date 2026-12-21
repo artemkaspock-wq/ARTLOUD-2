@@ -132,15 +132,12 @@ async def handle(update: Update, context: ContextTypes.DEFAULT_TYPE):
             os.remove(out_path)
 
 def run_bot():
-    print(">>> забуск бота <<<",
-flush=True)
+    print(">>> забуск бота <<<",flush=True)
     loop = asyncio.new_event_loop()
     asyncio.set_event_loop(loop)
-    tg_app = 
-Application.builder().token(TELEGRAM_TOKEN).build()
+    tg_app = Application.builder().token(TELEGRAM_TOKEN).build()
     tg_app.add_handler(MessageHandler(filters.TEXT & ~filters.COMMAND, handle))
-    print(">>> начинаю POLLING <<<",
-flush=True)
+    print(">>> начинаю POLLING <<<",flush=True)
     tg_app.run_polling()
 
 app = Flask(__name__)
